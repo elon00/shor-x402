@@ -1,12 +1,5 @@
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def usdcAsaMainnet : Nat := 31566704
+def minRequiredMicroUsdc : Nat := 5000
+def algorandTxIdLen : Nat := 52
 end LeanVerify
