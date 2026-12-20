@@ -18,7 +18,7 @@ export const handler: Handler = async (event: HandlerEvent, context: HandlerCont
   const bazaarData = {
     x402Version: '1.0.0',
     version: '1.0.0',
-    name: 'SHOR x402 — Post-Quantum Autonomous Agent Commerce Hub',
+    name: 'SHOR x402 â€” Post-Quantum Autonomous Agent Commerce Hub',
     type: 'ai-orchestrator',
     category: 'ai-orchestrator',
     description: 'Post-Quantum Autonomous Agent Commerce Protocol & Orchestration Engine on Algorand MainNet.',
