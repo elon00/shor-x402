@@ -226,7 +226,7 @@ export const GodModeOnChainHub: React.FC<GodModeOnChainHubProps> = ({
           <div>
             <div className="flex items-center gap-2">
               <h3 className="text-base font-bold text-slate-100 font-mono tracking-wide">
-                GOD MODE — 1-Click Automated On-Chain Solution
+                GOD MODE â€” 1-Click Automated On-Chain Solution
               </h3>
               <span className="px-2 py-0.5 rounded-full bg-amber-500/10 text-amber-300 border border-amber-500/30 text-[10px] font-mono font-bold">
                 MAINNET ACTIVE
